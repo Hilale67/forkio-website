@@ -1,0 +1,729 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hero {
+  background-color: black;
+  padding: 30px 60px 60px;
+  color: white;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 60px;
+}
+
+.logo {
+    display:flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 16px;
+    font-family: "Lato", Arial, sans-serif;
+}
+
+.logo img {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+  font-size: 16px;
+  font-weight: 700px;
+  list-style: none;
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.btn_buy {
+  background: #8D81AC;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 30px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+
+.hero-content h1 {
+  font-size: 82px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  font-family: "Montserrat", Arial, sans-serif ;
+}
+
+.subtitle {
+  color: #8D81AC;
+  font-size: 30px;
+  margin-bottom: 12px;
+  font-family: "Lato", Arial, sans-serif;
+}
+
+.version {
+  color: #848E97;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0px;
+  margin-bottom: 20px;
+  font-family: "Montserrat", Arial, sans-serif ;
+}
+
+.circle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: white;
+  margin: 0 -6px;
+  border: 2px solid #050505;
+}
+
+.hero-image {
+  width: calc(100% + 120px);
+  margin-left: -60px;
+  margin-right: -60px;
+  height: 500px;
+  background-image: url("images/1.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.btn-download {
+  margin-top: 40px;
+  background: #8D81AC;
+  color: white;
+  border: 2px;
+  padding: 16px 36px;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 21px;
+  cursor: pointer;
+  font-family: "Montserrat", Arial, sans-serif ;
+}
+
+.trial {
+  margin-top: 12px;
+  font-weight: 400;
+  font-size: 14px;
+  color: #848E97;
+  font-family: "Montserrat", Arial, sans-serif ;
+  
+}
+
+.editor-section {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.editor-section h2 {
+  font-size: 54px;
+  font-weight: 700;
+  color: #635C73;
+  letter-spacing: 0px;
+  margin-bottom: 24px;
+  font-family: "Montserrat", Arial, sans-serif ;
+  
+}
+
+.editor-section p {
+  max-width: 800px;
+  margin: 0 auto 30px;
+  color:#323232;
+  line-height: 32px;
+  font-size: 21px;
+  font-weight: 400;
+  font-family: "Lato", Arial, sans-serif;
+}
+
+
+.stats {
+  display: flex;
+  justify-content: center;
+}
+
+.stats img {
+  height: 26px;
+} 
+
+.btn-download:hover {
+  background: white;
+  color: #8D81AC;
+}
+
+.btn_buy:hover {
+  background: white;
+  color: #8D81AC;
+}
+
+.features-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  padding: 80px 60px;
+  align-items: center;
+}
+
+
+.features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  flex: 1;
+}
+
+.feature-item {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.feature-search {
+  width: 111px;
+  height: 64px;
+  flex-shrink: 0;
+}
+.feature-olcu {
+  width: 90px;
+  height: 80px;
+  flex-shrink: 0;
+}
+.feature-lab {
+  width: 60px;
+  height: 84px;
+  flex-shrink: 0;
+}
+.feature-time {
+  width: 71px;
+  height: 71px;
+  flex-shrink: 0;
+}
+
+.feature-item h3 {
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 8px;
+  color: #323232;
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+.feature-item p {
+  font-size: 14px;
+  color: #848E97;
+  line-height: 21px;
+  font-family: "Montserrat", Arial, sans-serif ;
+}
+
+.code-showcase {
+  flex: 1;
+  text-align: center;
+}
+
+.code-showcase h2 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #8D81AC;
+  margin-bottom: 30px;
+  font-family: "Montserrat", Arial, sans-serif ;
+}
+
+.code-image {
+  width: 700px;
+  height: 519px;
+  border-radius: 10px;
+}
+
+.testimonials-section {
+  background-image: url("images/background1.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 80px 60px;
+  text-align: center;
+  color: white;
+}
+
+.testimonials-section h2 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 60px;
+  color:white;
+  font-family: "Montserrat", Arial, sans-serif ;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px 40px;
+  margin-bottom: 50px;
+}
+
+.shw {
+  width:165px;
+  height: 43px;
+  margin-bottom: 16px;
+}
+
+.codrops{
+  height: 50px;
+  width: 148px;
+  margin-bottom: 16px;
+}
+.w{
+  height: 64px;
+  width: 64px;
+  margin-bottom: 16px;
+}
+.pixel {
+  height: 24px;
+  width: 225px;
+  margin-bottom: 16px;
+}
+.cb {
+  height: 34px;
+  width: 166px;
+  margin-bottom: 16px;
+}
+.tnw {
+  height: 34px;
+  width: 108px;
+  margin-bottom: 16px;
+}
+
+
+.testimonial p {
+  font-style: italic;
+  font-size: 16px;
+  line-height: 24px;
+  color: white;
+  max-width: 345px;
+  margin: 0 auto;
+  font-family: "Lato", Arial, sans-serif;
+
+}
+
+.testimonials-footer {
+  font-size: 14px;
+  color: #A291A5;
+  max-width: 887px;
+  margin: 0 auto;
+  line-height: 21px;
+  font-family: "Lato", Arial, sans-serif;
+}
+
+.pricing-section {
+  background-image: url("images/background2.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 80px 60px;
+  text-align: center;
+  color: white;
+}
+
+.pricing-section h2 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 60px;
+  font-family: "Montserrat", Arial, sans-serif ;
+}
+
+.pricing-cards {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 24px;
+}
+
+.pricing-card {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+  width: 220px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+
+.pricing-card.featured {
+  width: 240px;
+  margin-bottom: 40px;     
+  background: #463048;
+}
+
+.card-header {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 24px 0;
+}
+
+.card-header h3 {
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: 0px;
+  text-transform: uppercase;
+  color: white;
+  font-family: "Montserrat", Arial, sans-serif ;
+}
+
+.card-body {
+  padding: 30px 20px 40px;
+  box-sizing: border-box;
+}
+
+.price {
+  font-size: 60px;
+  font-weight: 400;
+  margin-bottom: 4px;
+  font-family: "Montserrat", Arial, sans-serif ;
+}
+
+.price span {
+  font-size: 60px;
+  font-weight: 700;
+  vertical-align: top;
+  font-family: "Montserrat", Arial, sans-serif ;
+}
+
+.per-month {
+  font-size: 14px;
+  color: white;
+  letter-spacing: 0px;
+  margin-bottom: 24px;
+  font-family: "Montserrat", Arial, sans-serif ;
+}
+
+.card-body hr {
+  border: none;
+  border-top: 2px solid #8D81AC;
+  width: 60px;
+  height: 5px;
+  margin: 0 auto 24px;
+}
+
+.features {
+  font-size: 16px;
+  color: white;
+  line-height: 18px;
+  margin-bottom: 30px;
+  font-family: "Montserrat", Arial, sans-serif ;
+}
+
+.btn-purchase {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 15px;
+  letter-spacing: 0px;
+  cursor: pointer;
+  font-family: "Montserrat", Arial, sans-serif ;
+}
+
+.btn-purchase:hover {
+  transform: scale(1.08);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+
+/* ==========================================================
+   HAMBURGER DÜYMƏSİ VƏ MOBİL MENYU (default: gizli, yalnız mobil ekranlarda görünür)
+========================================================== */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 26px;
+  height: 18px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.hamburger span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background: white;
+  border-radius: 2px;
+}
+
+.close-menu {
+  display: none;
+  align-self: flex-end;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+
+/* ==========================================================
+   768px — TABLET
+========================================================== */
+@media (max-width: 768px) {
+
+  /* ---- Navbar ---- */
+  .navbar {
+    margin-bottom: 30px;
+  }
+
+  .nav-links {
+    display: none; /* default gizli, JS ilə "open" class-ı əlavə olunanda görünür */
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  /* ---- Hero ---- */
+  .hero {
+    padding: 20px 24px 40px;
+  }
+
+  .hero-content h1 {
+    font-size: 48px;
+  }
+
+  .subtitle {
+    font-size: 20px;
+  }
+
+  .version {
+    font-size: 13px;
+  }
+
+  .hero-image {
+    width: calc(100% + 48px);
+    margin-left: -24px;
+    margin-right: -24px;
+    height: 320px;
+  }
+
+  .btn-download {
+    font-size: 16px;
+    padding: 14px 28px;
+  }
+
+  /* ---- Editor bölməsi ---- */
+  .editor-section {
+    padding: 60px 20px;
+  }
+
+  .editor-section h2 {
+    font-size: 36px;
+  }
+
+  .editor-section p {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  /* ---- Features bölməsi: sütun-sütun deyil, üst-üstə düzülür ---- */
+  .features-section {
+    flex-direction: column;
+    padding: 60px 24px;
+    gap: 40px;
+  }
+
+  .code-image {
+    width: 100%;
+    height: auto;
+  }
+
+  .code-showcase h2 {
+    font-size: 32px;
+  }
+
+  /* ---- Testimonials: 3 sütun yerinə 1 sütun ---- */
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .testimonials-section h2 {
+    font-size: 32px;
+  }
+
+  /* ---- Pricing: kartlar aşağı sətrə keçir ---- */
+  .pricing-cards {
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .pricing-card,
+  .pricing-card.featured {
+    width: 260px;
+    margin-bottom: 0;
+  }
+
+  .pricing-section h2 {
+    font-size: 32px;
+  }
+}
+
+
+/* ==========================================================
+   320px — MOBİL
+========================================================== */
+@media (max-width: 480px) {
+
+  /* ---- Navbar ---- */
+  .hero {
+    padding: 16px 16px 32px;
+  }
+
+  .logo span {
+    font-size: 18px;
+  }
+
+  .btn_buy {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+
+  /* ---- Mobil menyu tam ekran panel kimi açılır ---- */
+  .nav-links.open {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 70%;
+    height: 100%;
+    background: #111;
+    padding: 30px 24px;
+    gap: 24px;
+    z-index: 999;
+  }
+
+  .close-menu {
+    display: block;
+  }
+
+  /* ---- Hero ---- */
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .subtitle {
+    font-size: 15px;
+  }
+
+  .version {
+    font-size: 11px;
+  }
+
+  .hero-image {
+    width: calc(100% + 32px);
+    margin-left: -16px;
+    margin-right: -16px;
+    height: 200px;
+  }
+
+  .btn-download {
+    font-size: 14px;
+    padding: 12px 22px;
+  }
+
+  .trial {
+    font-size: 12px;
+  }
+
+  .stats img {
+    height: 18px;
+  }
+
+  /* ---- Editor bölməsi ---- */
+  .editor-section h2 {
+    font-size: 26px;
+  }
+
+  .editor-section p {
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  /* ---- Features ---- */
+  .features-section {
+    padding: 40px 16px;
+    gap: 30px;
+  }
+
+  .feature-item {
+    gap: 14px;
+  }
+
+  .feature-item h3 {
+    font-size: 14px;
+  }
+
+  .feature-item p {
+    font-size: 13px;
+  }
+
+  .code-showcase h2 {
+    font-size: 22px;
+  }
+
+  /* ---- Testimonials ---- */
+  .testimonials-section {
+    padding: 50px 20px;
+  }
+
+  .testimonials-section h2 {
+    font-size: 24px;
+  }
+
+  .testimonial p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .testimonials-footer {
+    font-size: 12px;
+  }
+
+  /* ---- Pricing ---- */
+  .pricing-section {
+    padding: 50px 20px;
+  }
+
+  .pricing-section h2 {
+    font-size: 24px;
+  }
+
+  .pricing-card,
+  .pricing-card.featured {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .price,
+  .price span {
+    font-size: 44px;
+  }
+}
